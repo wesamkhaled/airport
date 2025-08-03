@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pag4</title>
+    <style>
+        body{
+            background-color: azure;
+            background-size: cover;
+            background-repeat: no-repeat;
+            padding: 50px;
+        }
+        booking-form {
+      background-color:black;
+      padding: 30px;
+      max-width: 400px;
+      margin: auto;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1)
+        }
+        h1{
+            text-align: center;
+            color: black;
+        }
+            label {
+      display: block;
+      margin-top: 15px;
+      margin-bottom: 5px;
+      color: black;
+    }
+         input, select {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid white;
+      border-radius: 8px;
+         }
+         button{
+              width: 100%;
+              margin-top: 20px;
+              background-color: #0077b6;
+              color: white;
+              border: none;
+              padding: 12px;
+             font-size: 16px;
+             border-radius: 8px;
+         }
+    </style>
+</head>
+<body>
+    <div class="booking-form">
+        <h1>Booking Your Ticket</h1>
+        <form>
+            <label>Name</label>
+            <input type="text" name="name" required>
+            <label>Your E-mail </label>
+            <input type="email" name="email" required>
+            <label>chose country</label>
+            <select name="country" required>
+                <option value="chose county"></option>
+                <option>Egypt</option>
+                <option>Kuwait</option>
+                <option>Emirates</option>
+                <option>Bahrain</option>
+            </select>
+            <label>number of tickets</label>
+            <input type="number" name="tichets" required>
+        </form>
+        <button>
+            Book Now
+        </button>
+    </div>
+</body>
+</html>
